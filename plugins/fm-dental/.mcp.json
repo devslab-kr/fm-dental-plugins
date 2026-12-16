@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fm-dental": {
+      "type": "http",
+      "url": "https://fmdental2824.com/mcp"
+    }
+  }
+}
