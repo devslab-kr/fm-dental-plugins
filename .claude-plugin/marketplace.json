@@ -1,0 +1,18 @@
+{
+  "name": "fm-dental",
+  "owner": {
+    "name": "DevsLab",
+    "url": "https://devslab.kr"
+  },
+  "metadata": {
+    "description": "FM 덴탈서비스 공식 플러그인"
+  },
+  "plugins": [
+    {
+      "name": "fm-dental",
+      "source": "./plugins/fm-dental",
+      "description": "FM 덴탈서비스 계정으로 관리자, 기공소, 치과의 수거 요청과 진행 상황을 조회하고 처리합니다.",
+      "category": "productivity"
+    }
+  ]
+}
