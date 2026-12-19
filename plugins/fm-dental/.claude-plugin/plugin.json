@@ -1,18 +1,20 @@
 {
   "name": "fm-dental",
   "displayName": "FM Dental Busan",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "FM 덴탈서비스 부산 계정으로 관리자, 기공소, 치과가 자기 권한 안에서 수거 업무를 조회하고 처리합니다. Look up and handle dental pickup work in FM Dental Busan with your existing FM account.",
   "author": {
     "name": "DevsLab",
     "url": "https://devslab.kr"
   },
   "homepage": "https://fmdental2824.com",
+  "documentationUrl": "https://fmdental2824.com/claude",
+  "supportUrl": "https://fmdental2824.com/claude#claude-4",
   "privacyPolicyUrl": "https://fmdental2824.com/privacy",
   "termsOfServiceUrl": "https://fmdental2824.com/terms",
   "repository": "https://github.com/devslab-kr/fm-dental-plugins",
   "license": "MIT",
-  "icon": "assets/fm-icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "fm-dental",
     "dental",

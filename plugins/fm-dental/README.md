@@ -18,7 +18,7 @@ FM 덴탈서비스 부산(https://fmdental2824.com)을 Claude에서 쓰는 공�
 
 ## 설치
 
-claude.ai와 Claude 데스크톱에서는 설정의 커넥터에서 사용자 지정 커넥터로 `https://fmdental2824.com/mcp`를 추가합니다.
+claude.ai와 Claude 데스크톱에서는 Claude 디렉터리의 FM Dental Busan 페이지(https://claude.ai/directory/fm-dental-busan)에서 연결합니다.
 
 Claude Code에서는 다음을 실행합니다.
 
@@ -66,7 +66,7 @@ Each person can only reach what their own FM role and organization allow. Every 
 
 ## Setup
 
-In claude.ai or Claude Desktop, add `https://fmdental2824.com/mcp` as a custom connector in Settings. In Claude Code, run the two commands in the Korean section above. The FM sign-in and consent page opens in the browser on first use.
+In claude.ai or Claude Desktop, connect from the FM Dental Busan page in the Claude directory (https://claude.ai/directory/fm-dental-busan). In Claude Code, run the two commands in the Korean section above. The FM sign-in and consent page opens in the browser on first use.
 
 ## What it connects to
 
