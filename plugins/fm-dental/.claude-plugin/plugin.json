@@ -1,7 +1,7 @@
 {
   "name": "fm-dental",
   "displayName": "FM Dental Busan",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "FM 덴탈서비스 부산 계정으로 관리자, 기공소, 치과가 자기 권한 안에서 수거 업무를 조회하고 처리합니다. Look up and handle dental pickup work in FM Dental Busan with your existing FM account.",
   "author": {
     "name": "DevsLab",
