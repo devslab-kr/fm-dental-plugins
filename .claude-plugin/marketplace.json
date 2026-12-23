@@ -13,6 +13,12 @@
       "source": "./plugins/fm-dental",
       "description": "FM 덴탈서비스 부산 계정으로 관리자, 기공소, 치과가 자기 권한 안에서 수거 업무를 조회하고 처리합니다.",
       "category": "productivity"
+    },
+    {
+      "name": "fm-dental-admin",
+      "source": "./plugins/fm-dental-admin",
+      "description": "FM 덴탈서비스 부산 관리자 전용입니다. 관리자 수거 업무에 더해 제보와 공지사항을 조회하고, FM 화면에서 승인한 뒤 처리합니다.",
+      "category": "productivity"
     }
   ]
 }

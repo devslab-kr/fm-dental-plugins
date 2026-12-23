@@ -29,6 +29,12 @@ Claude Code에서는 다음을 실행합니다.
 
 처음 도구를 쓸 때 브라우저에 FM 로그인과 동의 화면이 열립니다. 비밀번호는 FM 화면에만 입력하며 Claude에 전달되지 않습니다.
 
+관리자가 제보와 공지사항까지 다루려면 `fm-dental` 대신 관리자 전용 플러그인을 설치합니다. 자세한 내용은 [관리자 플러그인](plugins/fm-dental-admin/README.md)에 있습니다.
+
+```
+/plugin install fm-dental-admin@fm-dental
+```
+
 ## 이 플러그인이 하는 통신
 
 - 원격 MCP 서버 `https://fmdental2824.com/mcp` 하나에만 연결합니다. 사용자의 컴퓨터에서 프로그램이나 훅을 실행하지 않습니다.

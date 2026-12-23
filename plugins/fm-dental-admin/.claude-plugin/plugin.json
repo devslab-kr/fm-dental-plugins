@@ -1,0 +1,25 @@
+{
+  "name": "fm-dental-admin",
+  "displayName": "FM Dental Busan 관리자",
+  "version": "0.1.0",
+  "description": "FM 덴탈서비스 부산의 관리자가 수거 업무에 더해 제보와 공지사항까지 조회하고, FM 화면에서 승인한 뒤 처리합니다. For FM Dental Busan administrators: pickup work, reports and notices, with every change approved on the FM website.",
+  "author": {
+    "name": "DevsLab",
+    "url": "https://devslab.kr"
+  },
+  "homepage": "https://fmdental2824.com",
+  "privacyPolicyUrl": "https://fmdental2824.com/privacy",
+  "termsOfServiceUrl": "https://fmdental2824.com/terms",
+  "repository": "https://github.com/devslab-kr/fm-dental-plugins",
+  "license": "MIT",
+  "keywords": [
+    "fm-dental",
+    "dental",
+    "pickup",
+    "logistics",
+    "administrator",
+    "korea",
+    "mcp"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}
