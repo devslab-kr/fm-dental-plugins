@@ -17,7 +17,7 @@
     {
       "name": "fm-dental-admin",
       "source": "./plugins/fm-dental-admin",
-      "description": "FM 덴탈서비스 부산 관리자 전용입니다. 관리자 수거 업무에 더해 제보와 공지사항을 조회하고, FM 화면에서 승인한 뒤 처리합니다.",
+      "description": "FM 덴탈서비스 부산 관리자 전용입니다. 관리자 화면의 업무를 조회하고, FM 화면에서 승인한 뒤 처리합니다.",
       "category": "productivity"
     }
   ]
