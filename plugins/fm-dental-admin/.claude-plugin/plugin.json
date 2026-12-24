@@ -1,8 +1,8 @@
 {
   "name": "fm-dental-admin",
   "displayName": "FM Dental Busan 관리자",
-  "version": "0.1.0",
-  "description": "FM 덴탈서비스 부산의 관리자가 수거 업무에 더해 제보와 공지사항까지 조회하고, FM 화면에서 승인한 뒤 처리합니다. For FM Dental Busan administrators: pickup work, reports and notices, with every change approved on the FM website.",
+  "version": "0.2.0",
+  "description": "FM 덴탈서비스 부산의 관리자가 관리자 화면의 업무를 조회하고, FM 화면에서 승인한 뒤 처리합니다. For FM Dental Busan administrators: the work of the admin website, with every change approved on the FM website.",
   "author": {
     "name": "DevsLab",
     "url": "https://devslab.kr"
